@@ -2739,25 +2739,27 @@ function App() {
           <div className="profile">J</div>
         </header>
 
-        <div className="search-container">
-          <Search size={20} />
+      <div className="search-container">
+    <Search size={20} className="search-icon" />
 
-          <input
-            type="search"
-            placeholder="Search songs, artists or albums..."
-            value={searchQuery}
-            onChange={(event) => setSearchQuery(event.target.value)}
-          />
+    <input
+        type="search"
+        placeholder="Search songs, artists or albums..."
+        value={searchQuery}
+        onChange={(event) => setSearchQuery(event.target.value)}
+    />
 
-          {searchQuery && (
-            <button
-              type="button"
-              onClick={() => setSearchQuery("")}
-            >
-              <X size={18} />
-            </button>
-          )}
-        </div>
+    {searchQuery && (
+        <button
+            type="button"
+            className="search-clear-button"
+            onClick={() => setSearchQuery("")}
+            aria-label="Clear search"
+        >
+            <X size={18} />
+        </button>
+    )}
+</div>
 
         {/* COMBINED ONLINE SEARCH RESULTS */}
 

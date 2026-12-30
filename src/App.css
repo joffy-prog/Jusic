@@ -3128,3 +3128,181 @@ html {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* =========================================
+   JUSIC FINAL MOBILE OVERRIDES
+   Fix search button and mobile layout
+========================================= */
+
+@media (max-width: 600px) {
+    /* SEARCH BAR */
+    .search-container {
+        width: 100%;
+        height: 54px;
+        min-height: 54px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0 14px;
+        border-radius: 14px;
+        overflow: hidden;
+    }
+    .search-container input {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        height: 100%;
+        font-size: 16px;
+        padding: 0;
+    }
+    /* SEARCH BUTTON - FIXED SIZE */
+    .search-container button {
+        width: 42px !important;
+        min-width: 42px !important;
+        max-width: 42px !important;
+        height: 42px !important;
+        min-height: 42px !important;
+        max-height: 42px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        flex: 0 0 42px !important;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        border: none !important;
+        border-radius: 50%;
+        background: transparent !important;
+        color: #999 !important;
+        box-shadow: none !important;
+        transform: none !important;
+        font-size: 0 !important;
+        line-height: 1 !important;
+        transition: color 0.2s ease !important;
+        -webkit-appearance: none;
+        appearance: none;
+    }
+    .search-container button svg {
+        width: 21px !important;
+        height: 21px !important;
+        min-width: 21px;
+        max-width: 21px;
+        flex-shrink: 0;
+    }
+    .search-container button:hover,
+    .search-container button:focus,
+    .search-container button:active {
+        background: transparent !important;
+        color: var(--green) !important;
+        outline: none !important;
+        box-shadow: none !important;
+        transform: none !important;
+    }
+    /* KEEP OTHER BUTTONS UNDER CONTROL */
+    .music-card button,
+    .player button,
+    .sidebar button {
+        max-width: 100%;
+    }
+    /* READABLE SONG CARDS */
+    .music-card h3 {
+        font-size: 16px;
+    }
+    .music-card>p {
+        font-size: 14px;
+    }
+    /* PREVENT MOBILE HORIZONTAL OVERFLOW */
+    .main-content,
+    .music-section,
+    .recommendations-page {
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+
+
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 380px) {
+    .search-container {
+        height: 50px;
+        min-height: 50px;
+    }
+    .search-container button {
+        width: 40px !important;
+        min-width: 40px !important;
+        max-width: 40px !important;
+        height: 40px !important;
+        min-height: 40px !important;
+        max-height: 40px !important;
+        flex-basis: 40px !important;
+    }
+}
+
+
+/* SEARCH BAR */
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.search-container .search-icon {
+    flex-shrink: 0;
+}
+
+
+/* SEARCH INPUT */
+
+.search-container input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+}
+
+
+/* CLEAR SEARCH BUTTON */
+
+.search-container .search-clear-button {
+    flex: 0 0 36px !important;
+    width: 36px !important;
+    min-width: 36px !important;
+    max-width: 36px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+    max-height: 36px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: transparent !important;
+    color: #999 !important;
+    font-size: 0 !important;
+    line-height: 1 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    transition: color 0.2s ease !important;
+    cursor: pointer;
+}
+
+.search-container .search-clear-button svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.search-container .search-clear-button:hover,
+.search-container .search-clear-button:focus,
+.search-container .search-clear-button:active {
+    background: transparent !important;
+    color: var(--green) !important;
+    transform: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}

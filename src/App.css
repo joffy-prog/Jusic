@@ -2387,3 +2387,744 @@ select:focus-visible {
         font-size: 13px;
     }
 }
+
+
+/* =========================================
+   JUSIC - MOBILE ACCESSIBILITY UPGRADE
+   Larger text, clearer controls and responsive
+   layouts for smartphones and tablets.
+========================================= */
+
+
+/* GENERAL READABILITY */
+
+@media (max-width: 800px) {
+    body {
+        font-size: 16px;
+        line-height: 1.65;
+    }
+    button,
+    input,
+    select {
+        font-size: 15px;
+    }
+    .main-content {
+        padding: 24px 18px 35px;
+    }
+    .greeting {
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
+    .topbar h2 {
+        font-size: 26px;
+    }
+    .search-container {
+        min-height: 54px;
+        padding: 0 16px;
+    }
+    .search-container input {
+        font-size: 16px;
+    }
+    .section-heading h2 {
+        font-size: 23px;
+    }
+    .section-heading>span {
+        font-size: 14px;
+    }
+    .hero-description {
+        font-size: 16px;
+    }
+    .explore-button {
+        min-height: 48px;
+        padding: 13px 22px;
+        font-size: 15px;
+    }
+    .nav-link {
+        min-height: 48px;
+        font-size: 15px;
+    }
+    .menu-title {
+        font-size: 12px;
+    }
+    .sidebar-empty {
+        font-size: 14px;
+    }
+    .sidebar-bottom {
+        font-size: 13px;
+    }
+    .music-card h3 {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+    .music-card>p {
+        font-size: 14px;
+    }
+    .song-album-label {
+        font-size: 13px;
+    }
+    .song-actions button {
+        min-width: 40px;
+        min-height: 40px;
+    }
+    .song-actions select {
+        font-size: 14px;
+        min-height: 42px;
+    }
+    .sort-control {
+        font-size: 15px;
+        min-height: 44px;
+    }
+    .playlist-details strong {
+        font-size: 16px;
+    }
+    .playlist-details span {
+        font-size: 13px;
+    }
+    .create-playlist-button {
+        min-height: 46px;
+        font-size: 14px;
+        padding: 12px 17px;
+    }
+    .empty-library h3 {
+        font-size: 21px;
+    }
+    .empty-library p {
+        font-size: 15px;
+    }
+    .playlist-banner p {
+        font-size: 15px;
+    }
+    .dashboard-welcome p:last-child {
+        font-size: 15px;
+    }
+    .dashboard-stat-top {
+        font-size: 14px;
+    }
+    .dashboard-stat-card>small {
+        font-size: 13px;
+    }
+    .dashboard-panel-heading h2 {
+        font-size: 21px;
+    }
+    .dashboard-panel-heading>div>p {
+        font-size: 12px;
+    }
+    .dashboard-chart-note {
+        font-size: 13px;
+    }
+    .activity-day>span {
+        font-size: 13px;
+    }
+    .overview-list span {
+        font-size: 14px;
+    }
+    .overview-list strong {
+        font-size: 15px;
+    }
+    .top-song-info strong {
+        font-size: 15px;
+    }
+    .top-song-info span {
+        font-size: 13px;
+    }
+    .top-song-count {
+        font-size: 13px;
+    }
+    .dashboard-quick-actions button {
+        min-height: 52px;
+        font-size: 14px;
+    }
+    .recommendations-hero p {
+        font-size: 16px;
+    }
+    .recommendation-mode button {
+        min-height: 48px;
+        font-size: 15px;
+    }
+    .recommendation-view-button {
+        min-height: 46px;
+        font-size: 14px;
+    }
+    .progress,
+    .now-playing-progress {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   SMARTPHONE LAYOUT
+========================================= */
+
+@media (max-width: 600px) {
+     :root {
+        --player-height: 112px;
+    }
+    body {
+        font-size: 16px;
+    }
+    .app {
+        padding-bottom: 125px;
+    }
+    /* MOBILE SIDEBAR */
+    .sidebar {
+        width: 58px;
+        padding: 18px 5px;
+        bottom: var(--player-height);
+        align-items: center;
+    }
+    .logo {
+        font-size: 18px;
+        letter-spacing: 0;
+        margin-bottom: 30px;
+    }
+    .menu {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .nav-link {
+        min-height: 49px;
+        padding: 12px 4px;
+    }
+    .nav-link svg {
+        width: 23px;
+        height: 23px;
+    }
+    /* MAIN CONTENT */
+    .main-content {
+        margin-left: 58px;
+        width: calc(100% - 58px);
+        padding: 20px 13px 35px;
+    }
+    .topbar {
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+    .topbar h2 {
+        font-size: 23px;
+    }
+    .greeting {
+        font-size: 12px;
+    }
+    .profile {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        font-size: 16px;
+    }
+    /* SEARCH */
+    .search-container {
+        min-height: 55px;
+        border-radius: 14px;
+        padding: 0 13px;
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+    .search-container input {
+        font-size: 16px;
+    }
+    .search-container input::placeholder {
+        font-size: 14px;
+    }
+    .search-container button svg {
+        width: 21px;
+        height: 21px;
+    }
+    /* HERO */
+    .hero {
+        min-height: 270px;
+        padding: 27px 18px;
+        border-radius: 16px;
+    }
+    .hero-text>p:first-child {
+        font-size: 13px;
+    }
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 43px);
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.7;
+        max-width: 100%;
+    }
+    .explore-button {
+        min-height: 48px;
+        font-size: 15px;
+    }
+    /* MUSIC SECTIONS */
+    .music-section {
+        margin-top: 30px;
+        margin-bottom: 25px;
+    }
+    .section-heading {
+        gap: 12px;
+        margin-bottom: 17px;
+    }
+    .section-heading h2 {
+        font-size: 21px;
+    }
+    .section-heading>span {
+        font-size: 14px;
+    }
+    /* SINGLE COLUMN SONG CARDS
+       Makes titles and artists easier to read. */
+    .music-grid,
+    .music-section .music-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+    .music-card,
+    .music-section .music-card {
+        display: grid;
+        grid-template-columns: 90px minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        column-gap: 14px;
+        align-items: center;
+        padding: 12px;
+        border-radius: 12px;
+    }
+    .music-card .cover {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        width: 90px;
+        height: 90px;
+        margin: 0;
+    }
+    .music-card h3 {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: 16px;
+        line-height: 1.4;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        margin-bottom: 4px;
+    }
+    .music-card>p {
+        grid-column: 2;
+        grid-row: 2;
+        font-size: 14px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    .music-card .song-album-label {
+        grid-column: 2;
+        grid-row: 3;
+        font-size: 13px;
+        white-space: normal;
+    }
+    .card-play {
+        width: 42px;
+        height: 42px;
+        opacity: 1;
+        transform: none;
+        bottom: 5px;
+        right: 5px;
+    }
+    .song-actions {
+        grid-column: 1 / -1;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 9px;
+        margin-top: 12px;
+    }
+    .song-actions button {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 9px;
+    }
+    .song-actions select {
+        min-height: 44px;
+        font-size: 14px;
+        padding: 8px;
+    }
+    /* PLAYLISTS */
+    .playlist-banner {
+        padding: 22px 17px;
+        min-height: 155px;
+    }
+    .playlist-banner h2 {
+        font-size: 25px;
+    }
+    .playlist-banner p {
+        font-size: 14px;
+    }
+    .playlist-list {
+        grid-template-columns: 1fr;
+    }
+    .playlist-item {
+        padding: 15px;
+    }
+    .playlist-icon {
+        width: 52px;
+        height: 52px;
+    }
+    .playlist-details strong {
+        font-size: 16px;
+    }
+    .playlist-details span {
+        font-size: 14px;
+    }
+    .create-playlist-button {
+        min-height: 48px;
+        font-size: 14px;
+    }
+    /* DASHBOARD */
+    .jusic-dashboard {
+        gap: 20px;
+    }
+    .dashboard-welcome {
+        min-height: 170px;
+        padding: 20px 16px;
+    }
+    .dashboard-welcome h1 {
+        font-size: 27px;
+    }
+    .dashboard-welcome p:last-child {
+        font-size: 14px;
+    }
+    .dashboard-welcome-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+    }
+    .dashboard-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+    .dashboard-stat-card {
+        padding: 14px 11px;
+        gap: 10px;
+    }
+    .dashboard-stat-top {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+    .dashboard-stat-card>strong {
+        font-size: 25px;
+    }
+    .dashboard-stat-card>small {
+        font-size: 12px;
+    }
+    .dashboard-panels {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-panel {
+        padding: 17px 13px;
+    }
+    .dashboard-panel-heading h2 {
+        font-size: 20px;
+    }
+    .activity-chart {
+        gap: 7px;
+    }
+    .activity-day>span {
+        font-size: 12px;
+    }
+    .overview-list span {
+        font-size: 14px;
+    }
+    .overview-list strong {
+        font-size: 15px;
+    }
+    .top-song-row {
+        gap: 10px;
+    }
+    .top-song-cover {
+        width: 44px;
+        height: 44px;
+    }
+    .top-song-info strong {
+        font-size: 14px;
+    }
+    .top-song-info span {
+        font-size: 13px;
+    }
+    .top-song-count {
+        font-size: 12px;
+    }
+    .dashboard-quick-actions {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .dashboard-quick-actions button {
+        min-height: 52px;
+        font-size: 15px;
+    }
+    /* RECOMMENDATIONS */
+    .recommendations-page {
+        padding: 20px 12px;
+    }
+    .recommendations-hero h1 {
+        font-size: 29px;
+    }
+    .recommendations-hero p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+    .recommendation-mode {
+        gap: 9px;
+    }
+    .recommendation-mode button {
+        min-height: 47px;
+        padding: 11px 13px;
+        font-size: 14px;
+    }
+    .music-section.personalized-section,
+    .music-section.most-played-section,
+    .music-section.recently-added-section {
+        padding: 13px;
+    }
+    /* BOTTOM MUSIC PLAYER */
+    .player {
+        height: var(--player-height);
+        min-height: var(--player-height);
+        padding: 10px 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+        gap: 8px;
+    }
+    .now-playing {
+        width: 100%;
+        min-height: 43px;
+        gap: 10px;
+    }
+    .mini-cover {
+        width: 43px;
+        height: 43px;
+    }
+    .track-info {
+        flex: 1;
+    }
+    .track-info h4 {
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    .track-info p {
+        font-size: 12px;
+        margin-top: 2px;
+    }
+    .now-playing>button {
+        display: grid;
+        min-width: 40px;
+        min-height: 40px;
+    }
+    .open-now-playing {
+        min-width: 40px;
+        min-height: 40px;
+    }
+    .player-controls {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+    }
+    .control-buttons {
+        justify-content: center;
+        gap: 32px;
+        margin: 0;
+    }
+    .control-buttons button {
+        min-width: 40px;
+        min-height: 40px;
+    }
+    .control-buttons button svg {
+        width: 22px;
+        height: 22px;
+    }
+    .control-buttons .play-button {
+        width: 44px;
+        height: 44px;
+    }
+    .control-buttons .play-button svg {
+        width: 22px;
+        height: 22px;
+    }
+    .progress {
+        display: none;
+    }
+    .volume {
+        display: none;
+    }
+    /* NOW PLAYING FULL SCREEN */
+    .now-playing-overlay {
+        padding: 65px 17px 25px;
+    }
+    .close-now-playing {
+        top: 15px;
+        right: 15px;
+    }
+    .large-album-cover {
+        width: min(75vw, 300px);
+        margin-bottom: 25px;
+    }
+    .now-playing-label {
+        font-size: 13px;
+    }
+    .now-playing-content h1 {
+        font-size: 27px;
+        line-height: 1.4;
+    }
+    .now-playing-artist {
+        font-size: 16px;
+        margin-bottom: 27px;
+    }
+    .now-playing-controls {
+        gap: 25px;
+        margin-bottom: 30px;
+    }
+    .now-playing-controls button {
+        min-width: 42px;
+        min-height: 42px;
+        display: grid;
+        place-items: center;
+    }
+    .now-playing-controls .large-play-button {
+        width: 65px;
+        height: 65px;
+    }
+    .now-playing-progress {
+        font-size: 13px;
+        gap: 8px;
+    }
+    /* IMPROVED TOUCH TARGETS */
+    .playlist-delete,
+    .delete-song-button {
+        min-width: 44px;
+        min-height: 44px;
+    }
+    .recommendation-view-button {
+        min-height: 48px;
+        padding: 12px 17px;
+    }
+    .library-heading-actions button {
+        min-height: 44px;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL SMARTPHONES
+========================================= */
+
+@media (max-width: 380px) {
+    .main-content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .music-card,
+    .music-section .music-card {
+        grid-template-columns: 76px minmax(0, 1fr);
+        column-gap: 11px;
+        padding: 10px;
+    }
+    .music-card .cover {
+        width: 76px;
+        height: 76px;
+    }
+    .music-card h3 {
+        font-size: 15px;
+    }
+    .music-card>p {
+        font-size: 13px;
+    }
+    .song-album-label {
+        font-size: 12px;
+    }
+    .control-buttons {
+        gap: 23px;
+    }
+    .dashboard-stat-card {
+        padding: 12px 9px;
+    }
+    .dashboard-stat-card>strong {
+        font-size: 23px;
+    }
+    .topbar h2 {
+        font-size: 21px;
+    }
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* =========================================
+   TABLET IMPROVEMENTS
+========================================= */
+
+@media (min-width: 601px) and (max-width: 800px) {
+    .sidebar {
+        width: 190px;
+        padding: 25px 13px;
+    }
+    .main-content {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+    }
+    .music-grid,
+    .music-section .music-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .music-card h3 {
+        font-size: 16px;
+    }
+    .music-card>p {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   ACCESSIBILITY: TOUCH AND CONTRAST
+========================================= */
+
+@media (hover: none) {
+    .card-play {
+        opacity: 1;
+        transform: none;
+    }
+    .music-card:hover {
+        transform: none;
+    }
+}
+
+button,
+input,
+select {
+    touch-action: manipulation;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+
+
+/* Respect the user's device text-size preferences. */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+
+/* Reduced motion preference. */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
